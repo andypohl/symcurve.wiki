@@ -15,3 +15,5 @@ OPTIONS:
    --symcurve-step <int>          default 1
    --min-linker-size <int>        default 30
 ```
+
+* Probably use [Clap](https://docs.rs/clap/latest/clap/).
