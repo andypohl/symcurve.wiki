@@ -5,7 +5,6 @@ symcurve [options] <input.fasta.gz> <output.bigWig>
 
 OPTIONS:
 
-   -v,--verbose                   more detailed output
    --matrices <symcurve_mat.yml>  custom roll/twist matrices
    --curve-step <int>             default 15
    --curve-scale <0-1 float>      default 0.33335
@@ -14,6 +13,7 @@ OPTIONS:
    --symcurve-win <int>           default 101
    --symcurve-step <int>          default 1
    --min-linker-size <int>        default 30
+   -v,--verbose                   more detailed output
 ```
 
 * Probably use [Clap](https://docs.rs/clap/latest/clap/).
